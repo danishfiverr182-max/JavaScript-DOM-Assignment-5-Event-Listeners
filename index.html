@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DOM Assignment #5 – Event Listeners</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+
+    <header>
+      <h1>DOM Assignment #5</h1>
+      <p class="subtitle">Event Listeners in JavaScript</p>
+    </header>
+
+    <main>
+
+      <section class="task-card" id="task1">
+        <span class="task-label">Task 1</span>
+        <h2>Button Click Event</h2>
+        <p class="task-desc">Click the button to trigger an alert message.</p>
+        <button id="btn-alert">Click Me</button>
+      </section>
+
+      <section class="task-card" id="task2">
+        <span class="task-label">Task 2</span>
+        <h2>Change Text on Click</h2>
+        <p class="task-desc">Press the button to update the paragraph below.</p>
+        <p id="change-text-para">Original paragraph text is shown here.</p>
+        <button id="btn-change-text">Change Text</button>
+      </section>
+
+      <section class="task-card" id="task3">
+        <span class="task-label">Task 3</span>
+        <h2>Background Color Change</h2>
+        <p class="task-desc">Click to change the page background color each time.</p>
+        <button id="btn-bg-color">Change Background</button>
+      </section>
+
+      <section class="task-card" id="task4">
+        <span class="task-label">Task 4</span>
+        <h2>Live Typing Preview</h2>
+        <p class="task-desc">Type something below and watch it appear live.</p>
+        <input type="text" id="live-input" placeholder="Start typing here…" />
+        <p id="live-output" class="live-output">Your text will appear here.</p>
+      </section>
+
+      <section class="task-card" id="task5">
+        <span class="task-label">Task 5</span>
+        <h2>Mouse Enter &amp; Leave</h2>
+        <p class="task-desc">Hover over the box below to see it react.</p>
+        <div id="hover-box">Hover over me!</div>
+      </section>
+
+      <section class="task-card" id="task6">
+        <span class="task-label">Task 6</span>
+        <h2>Double Click Event</h2>
+        <p class="task-desc">Double-click the button to trigger a special alert.</p>
+        <button id="btn-dblclick">Double Click Me</button>
+      </section>
+
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
